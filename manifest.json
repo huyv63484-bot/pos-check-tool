@@ -1,9 +1,9 @@
 {
-  "version": "2026.11.29-1434",
+  "version": "2026.11.29-1503",
   "released_at": "2026-11-29",
-  "notes": "Thêm nút chọn nhanh 'Tháng trước' (từ ngày 01 đến ngày cuối tháng trước) cho cả Tab Tra cứu theo Mã SP và Tab Bộ lọc Team / Danh mục / Store.",
-  "zip_file": "POS_CHECK_TOOL_v2026.11.29-1434.zip",
-  "zip_url": "https://raw.githubusercontent.com/huyv63484-bot/pos-check-tool/main/releases/POS_CHECK_TOOL_v2026.11.29-1434.zip",
-  "sha256": "ac5441ccf5f51098b3624ae04944299c0d8d48010e32290e919d2a2e903c8c69",
+  "notes": "Thêm thống kê & hiển thị tổng tiền COD trên thanh tóm tắt, bảng Nhân sự, bảng Page FB, Danh sách đơn hàng, Copy báo cáo và xuất CSV.",
+  "zip_file": "POS_CHECK_TOOL_v2026.11.29-1503.zip",
+  "zip_url": "https://raw.githubusercontent.com/huyv63484-bot/pos-check-tool/main/releases/POS_CHECK_TOOL_v2026.11.29-1503.zip",
+  "sha256": "d64bbd5dca3a4f84b3e1a320600355cda453c55561de5b89103cdf8eed590511",
   "file_count": 16
 }
