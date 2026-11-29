@@ -1,9 +1,9 @@
 {
-  "version": "2026.11.29-1419",
+  "version": "2026.11.29-1426",
   "released_at": "2026-11-29",
   "notes": "Thêm bộ lọc 3 nhóm (TEAM NHÀ 7 người - bỏ HUỲNH MKT, DANH MỤC POS, STORE) và rút gọn Excel theo Store còn Store/Ảnh/Mã/SL đơn xác nhận.",
-  "zip_file": "POS_CHECK_TOOL_v2026.11.29-1419.zip",
-  "zip_url": "https://raw.githubusercontent.com/huyv63484-bot/pos-check-tool/main/releases/POS_CHECK_TOOL_v2026.11.29-1419.zip",
-  "sha256": "147e97d347e743ce3ab830d71d08fdb321dd9bafd7a5ce1fd7875b342903b0f8",
+  "zip_file": "POS_CHECK_TOOL_v2026.11.29-1426.zip",
+  "zip_url": "https://raw.githubusercontent.com/huyv63484-bot/pos-check-tool/main/releases/POS_CHECK_TOOL_v2026.11.29-1426.zip",
+  "sha256": "907fabe2fcc43b5dd61dd71bc02779e223286cd3cd15d1ba0331ae18e17ee4e8",
   "file_count": 16
 }
