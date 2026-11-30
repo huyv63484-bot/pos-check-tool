@@ -1,9 +1,9 @@
 {
-  "version": "2026.11.29-2354",
-  "released_at": "2026-11-29",
+  "version": "2026.11.30-2240",
+  "released_at": "2026-11-30",
   "notes": "Hỗ trợ thêm máy Mac (macOS): thêm file chạy run_pos_check_mac.command và tương thích mở Excel / font chữ trên macOS.",
-  "zip_file": "POS_CHECK_TOOL_v2026.11.29-2354.zip",
-  "zip_url": "https://raw.githubusercontent.com/huyv63484-bot/pos-check-tool/main/releases/POS_CHECK_TOOL_v2026.11.29-2354.zip",
-  "sha256": "b383dcb2c81f03a14e947305ca6c78487547d7c4d53e8bab9d7067e7fc5cd6d4",
+  "zip_file": "POS_CHECK_TOOL_v2026.11.30-2240.zip",
+  "zip_url": "https://raw.githubusercontent.com/huyv63484-bot/pos-check-tool/main/releases/POS_CHECK_TOOL_v2026.11.30-2240.zip",
+  "sha256": "fbceea15e19f2b2f58eb6aa3d83d2cd2db525426c3b918620831309ecca59523",
   "file_count": 17
 }
