@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.01-1624",
+  "version": "2026.12.01-1632",
   "released_at": "2026-12-01",
-  "notes": "Thêm đủ 17 trạng thái đơn của Pancake POS vào ô tick ở cả 2 tab (Chờ chuyển hàng, Đã đặt hàng, Đã gửi hàng, Đã nhận, Đã thu tiền, Đã đối soát, Đang hoàn, Đã hoàn, Hủy một phần, Đã hủy, Đã xóa), chia 2 hàng, thêm nút Chọn tất cả / Bỏ chọn hết.",
-  "zip_file": "POS_CHECK_TOOL_v2026.12.01-1624.zip",
-  "zip_url": "https://raw.githubusercontent.com/huyv63484-bot/pos-check-tool/main/releases/POS_CHECK_TOOL_v2026.12.01-1624.zip",
-  "sha256": "076e5dbcf10a8620adf0446af1fde112f2a45e99b689285d6881d2da142ec8e4",
+  "notes": "Thêm tổng tiền COD ở tab Tra cứu theo Mã SP: cột Tổng COD trong bảng, COD từng đơn trong danh sách đơn, dòng COD trong báo cáo tóm tắt và file CSV. (Bản trước: thêm đủ 17 trạng thái đơn POS, nút Chọn hết / Bỏ hết.)",
+  "zip_file": "POS_CHECK_TOOL_v2026.12.01-1632.zip",
+  "zip_url": "https://raw.githubusercontent.com/huyv63484-bot/pos-check-tool/main/releases/POS_CHECK_TOOL_v2026.12.01-1632.zip",
+  "sha256": "97cd9f57d0131e83133072ed1e68b79b34d4326ab099ef1beabd945731fe63c8",
   "file_count": 18
 }
