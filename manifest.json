@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.01-1933",
-  "released_at": "2026-12-01",
+  "version": "2026.12.05-1127",
+  "released_at": "2026-12-05",
   "notes": "Bỏ cột Quà tặng kèm và cột (Trống) khỏi bảng kết quả cho gọn. Ô Từ ngày / Đến ngày: bấm vào là hiện bảng lịch để chọn ngày (có nút 📅). Thêm Tồn kho + Có thể bán ở tab Tra cứu theo Mã SP: cột trong bảng, tồn từng mẫu trong danh sách đơn, dòng tồn kho trong báo cáo tóm tắt và CSV. (Bản trước: thêm Tổng COD.)",
-  "zip_file": "POS_CHECK_TOOL_v2026.12.01-1933.zip",
-  "zip_url": "https://raw.githubusercontent.com/huyv63484-bot/pos-check-tool/main/releases/POS_CHECK_TOOL_v2026.12.01-1933.zip",
-  "sha256": "f99f8479066c5c2472bdc7de07b6d558f36a7743208be657be47b559b0cc18cd",
+  "zip_file": "POS_CHECK_TOOL_v2026.12.05-1127.zip",
+  "zip_url": "https://raw.githubusercontent.com/huyv63484-bot/pos-check-tool/main/releases/POS_CHECK_TOOL_v2026.12.05-1127.zip",
+  "sha256": "55cb7d5b0bcd5c963e1442748d43e55b42e9834ac197e5a91f4b1e96b843b500",
   "file_count": 24
 }
