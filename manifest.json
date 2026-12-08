@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.08-1802",
+  "version": "2026.12.08-1835",
   "released_at": "2026-12-08",
   "notes": "Phiếu đặt hàng Excel: ô TỔNG SỐ LƯỢNG tự cộng lại khi sửa số lượng trên file. (Bản trước: bỏ cột Quà tặng kèm và cột (Trống), bấm ô ngày hiện bảng lịch, thêm Tồn kho + Có thể bán ở tab Tra cứu theo Mã SP.)",
-  "zip_file": "POS_CHECK_TOOL_v2026.12.08-1802.zip",
-  "zip_url": "https://raw.githubusercontent.com/huyv63484-bot/pos-check-tool/main/releases/POS_CHECK_TOOL_v2026.12.08-1802.zip",
-  "sha256": "5c5d6bd0987796ce25b406fabcc63d3028a7850119f8fad6ae107e0fed75a63b",
+  "zip_file": "POS_CHECK_TOOL_v2026.12.08-1835.zip",
+  "zip_url": "https://raw.githubusercontent.com/huyv63484-bot/pos-check-tool/main/releases/POS_CHECK_TOOL_v2026.12.08-1835.zip",
+  "sha256": "3293e64dc74add0722b53c6fdd15da7b3db2d86dac72deb3377b59a6efff1c80",
   "file_count": 24
 }
